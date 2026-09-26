@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Right, but Can You Show It? Correct Answers from Multimodal LLMs Rarely Come with Faithful Evidence"
+message: "Please cite this paper when using RSFaith-Bench."
+authors:
+  - name: "Anonymous Authors"
+version: "0.1.0"
